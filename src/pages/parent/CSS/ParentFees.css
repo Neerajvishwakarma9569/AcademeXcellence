@@ -1,0 +1,133 @@
+.pf-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pf-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.pf-head h1 { margin: 0 0 4px; font-size: 1.46rem; }
+.pf-head p { margin: 0; color: var(--text-secondary); font-size: 0.86rem; }
+
+.pf-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.pf-status-badge.paid { background: rgba(22, 163, 74, 0.14); color: #15803d; }
+.pf-status-badge.partial { background: rgba(217, 119, 6, 0.14); color: #b45309; }
+.pf-status-badge.due { background: rgba(220, 38, 38, 0.14); color: #b91c1c; }
+
+.pf-error { padding: 11px 14px; border-radius: 10px; background: rgba(220, 38, 38, 0.1); color: #b91c1c; font-size: 0.84rem; }
+
+.pf-overdue-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  background: rgba(220, 38, 38, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  color: #b91c1c;
+}
+.pf-overdue-alert strong { display: block; font-size: 0.86rem; }
+.pf-overdue-alert span { font-size: 0.8rem; color: var(--text-primary); }
+
+.pf-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.pf-kpi {
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid #2563eb;
+  box-shadow: var(--shadow-sm);
+}
+
+.pf-kpi.success { border-top-color: #16a34a; }
+.pf-kpi.danger { border-top-color: #dc2626; }
+.pf-kpi.sky { border-top-color: #0284c7; }
+
+.pf-kpi span { display: inline-flex; align-items: center; gap: 4px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); }
+.pf-kpi strong { display: block; font-size: 1.32rem; margin: 4px 0 2px; }
+.pf-kpi small { font-size: 0.73rem; color: var(--text-secondary); }
+
+.pf-progress-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+
+.pf-progress-top { display: flex; justify-content: space-between; font-size: 0.82rem; margin-bottom: 8px; }
+.pf-progress-top span { color: #2563eb; font-weight: 700; }
+.pf-progress-bar { height: 10px; border-radius: 999px; background: var(--bg-surface-muted); overflow: hidden; }
+.pf-progress-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #1d4ed8 0%, #16a34a 100%); transition: width 280ms ease; }
+
+.pf-gateway-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 11px 14px;
+  border-radius: 11px;
+  background: rgba(37, 99, 235, 0.08);
+  color: #1e3a8a;
+  font-size: 0.8rem;
+}
+
+.pf-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.pf-card-head h2 { display: flex; align-items: center; gap: 7px; margin: 0 0 12px; font-size: 1.02rem; }
+.pf-table-wrap { width: 100%; overflow-x: auto; }
+.pf-table { width: 100%; border-collapse: collapse; font-size: 0.83rem; }
+.pf-table th { text-align: left; padding: 9px 10px; font-size: 0.71rem; text-transform: uppercase; color: var(--text-muted); border-bottom: 1px solid var(--border-color); white-space: nowrap; }
+.pf-table td { padding: 10px; border-bottom: 1px solid var(--border-color); }
+.pf-mode { text-transform: capitalize; }
+.pf-amt { font-weight: 700; color: #15803d; }
+
+.pf-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid rgba(37, 99, 235, 0.35);
+  background: rgba(37, 99, 235, 0.08);
+  color: #1d4ed8;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pf-muted { margin: 0; color: var(--text-muted); font-size: 0.84rem; }
+.pf-empty { padding: 48px 24px; text-align: center; background: var(--bg-surface); border: 1px dashed var(--border-strong); border-radius: 16px; color: var(--text-secondary); }
+.pf-empty svg { color: #2563eb; margin-bottom: 8px; }
+
+@media (max-width: 960px) {
+  .pf-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+  .pf-kpis { grid-template-columns: 1fr; }
+}

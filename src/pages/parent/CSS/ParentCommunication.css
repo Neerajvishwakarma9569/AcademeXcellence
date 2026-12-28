@@ -1,0 +1,49 @@
+.pcom-page { display: flex; flex-direction: column; gap: 16px; }
+.pcom-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; }
+.pcom-head h1 { margin: 0 0 4px; font-size: 1.46rem; }
+.pcom-head p { margin: 0; color: var(--text-secondary); font-size: 0.86rem; }
+
+.pcom-tabs { display: flex; gap: 6px; padding: 4px; border-radius: 11px; background: var(--bg-surface); border: 1px solid var(--border-color); }
+.pcom-tab { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 8px; border: none; background: transparent; color: var(--text-secondary); font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+.pcom-tab.active { background: #2563eb; color: #fff; }
+
+.pcom-toast { display: flex; align-items: center; gap: 8px; padding: 11px 14px; border-radius: 10px; font-size: 0.84rem; font-weight: 600; }
+.pcom-toast.success { background: rgba(22, 163, 74, 0.12); color: #15803d; }
+.pcom-toast.error { background: rgba(220, 38, 38, 0.12); color: #b91c1c; }
+.pcom-toast button { margin-left: auto; border: none; background: transparent; color: inherit; cursor: pointer; }
+
+.pcom-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 18px; }
+.pcom-card { background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow-sm); }
+.pcom-card h2 { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 1.02rem; }
+
+.pcom-field { display: flex; flex-direction: column; gap: 4px; }
+.pcom-field label { font-size: 0.78rem; font-weight: 600; color: var(--text-secondary); }
+.pcom-field input, .pcom-field select, .pcom-field textarea { padding: 9px 11px; border-radius: 9px; border: 1px solid var(--border-color); background: var(--bg-surface-muted); color: var(--text-primary); font-size: 0.85rem; }
+.pcom-row2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+
+.pcom-btn-pri { display: inline-flex; align-items: center; gap: 7px; padding: 10px 16px; border-radius: 10px; border: none; background: #2563eb; color: #fff; font-weight: 600; cursor: pointer; align-self: flex-start; }
+
+.pcom-teacher-strip { padding-top: 10px; border-top: 1px solid var(--border-color); display: grid; gap: 6px; }
+.pcom-teacher-strip h4 { display: flex; align-items: center; gap: 5px; margin: 0; font-size: 0.82rem; }
+.pcom-t-row { display: flex; justify-content: space-between; font-size: 0.78rem; padding: 7px 10px; border-radius: 8px; background: var(--bg-surface-muted); }
+
+.pcom-list { display: flex; flex-direction: column; gap: 10px; }
+.pcom-msg { padding: 12px 14px; border-radius: 12px; background: var(--bg-surface-muted); border-left: 3px solid #2563eb; }
+.pcom-msg.received { border-left-color: #16a34a; }
+.pcom-msg-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.pcom-msg-top strong { font-size: 0.86rem; }
+.pcom-cat { padding: 2px 8px; border-radius: 999px; background: rgba(37, 99, 235, 0.12); color: #1d4ed8; font-size: 0.68rem; font-weight: 700; text-transform: capitalize; }
+.pcom-msg-sub { font-size: 0.78rem; font-weight: 600; color: #2563eb; margin-top: 3px; }
+.pcom-msg p { margin: 5px 0; font-size: 0.83rem; }
+.pcom-msg small { font-size: 0.71rem; color: var(--text-muted); }
+
+.pcom-badge { padding: 2px 9px; border-radius: 999px; font-size: 0.68rem; font-weight: 700; text-transform: capitalize; background: rgba(217, 119, 6, 0.14); color: #b45309; }
+.pcom-badge.scheduled, .pcom-badge.completed { background: rgba(22, 163, 74, 0.14); color: #15803d; }
+
+.pcom-muted { margin: 0; font-size: 0.84rem; color: var(--text-muted); }
+.pcom-empty { padding: 48px 24px; text-align: center; background: var(--bg-surface); border: 1px dashed var(--border-strong); border-radius: 16px; color: var(--text-secondary); }
+.pcom-empty svg { color: #2563eb; margin-bottom: 8px; }
+
+@media (max-width: 920px) {
+  .pcom-grid { grid-template-columns: 1fr; }
+}

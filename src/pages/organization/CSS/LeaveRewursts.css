@@ -1,0 +1,246 @@
+.lv-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lv-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.lv-head h1 {
+  margin: 0 0 4px;
+  font-size: 1.56rem;
+}
+
+.lv-head p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.lv-head-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.lv-btn-pri {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: linear-gradient(135deg, #0d9488 0%, #4f46e5 100%);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.lv-btn-sec {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.lv-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lv-tab {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lv-tab.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.lv-toast {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--color-success-soft);
+  color: var(--color-success);
+  font-weight: 600;
+  font-size: 0.86rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.lv-toast.error {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+.lv-toast button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.lv-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lv-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.lv-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.lv-table th {
+  text-align: left;
+  padding: 10px;
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.lv-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: middle;
+}
+
+.lv-table tr:last-child td {
+  border-bottom: none;
+}
+
+.lv-sub {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.lv-pill {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.lv-pill.approved {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+}
+
+.lv-pill.pending {
+  background: var(--color-warning-soft);
+  color: var(--color-warning);
+}
+
+.lv-pill.rejected,
+.lv-pill.cancelled {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+.lv-act-btn {
+  padding: 6px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.77rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lv-act-btn.approve {
+  color: var(--color-success);
+}
+
+.lv-act-btn.reject {
+  color: var(--color-danger);
+}
+
+.lv-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.lv-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.lv-field.span-2 {
+  grid-column: span 2;
+}
+
+.lv-field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.lv-field input,
+.lv-field select,
+.lv-field textarea {
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+}
+
+.lv-empty {
+  padding: 36px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 680px) {
+  .lv-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .lv-field.span-2 {
+    grid-column: span 1;
+  }
+}

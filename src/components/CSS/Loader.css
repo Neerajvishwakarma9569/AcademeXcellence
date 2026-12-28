@@ -1,0 +1,34 @@
+.loader-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px;
+  color: var(--text-secondary);
+}
+
+.loader-wrapper.fullscreen {
+  min-height: 100vh;
+  background: var(--bg-app);
+}
+
+.loader-spinner {
+  width: 34px;
+  height: 34px;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: attendflow-spin 0.75s linear infinite;
+}
+
+.loader-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@keyframes attendflow-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

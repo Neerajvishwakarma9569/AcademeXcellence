@@ -1,0 +1,43 @@
+.pbus-page { display: flex; flex-direction: column; gap: 16px; }
+.pbus-head h1 { margin: 0 0 4px; font-size: 1.46rem; }
+.pbus-head p { margin: 0; color: var(--text-secondary); font-size: 0.86rem; }
+.pbus-error { padding: 11px 14px; border-radius: 10px; background: rgba(220, 38, 38, 0.1); color: #b91c1c; font-size: 0.84rem; }
+
+.pbus-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; }
+.pbus-card { background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow-sm); }
+.pbus-card h3 { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 1rem; }
+
+.pbus-hero { display: flex; align-items: center; gap: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--border-color); }
+.pbus-icon { width: 50px; height: 50px; border-radius: 14px; background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%); color: #fff; display: grid; place-items: center; flex-shrink: 0; }
+.pbus-hero span { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); }
+.pbus-hero h2 { margin: 2px 0; font-size: 1.35rem; }
+.pbus-hero p { margin: 0; font-size: 0.84rem; color: var(--text-secondary); }
+.pbus-status { margin-left: auto; padding: 4px 11px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; text-transform: capitalize; background: rgba(22, 163, 74, 0.12); color: #15803d; }
+
+.pbus-contacts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.pbus-contacts > div { padding: 12px; border-radius: 11px; background: var(--bg-surface-muted); display: flex; flex-direction: column; gap: 3px; }
+.pbus-contacts > div.emergency { background: rgba(220, 38, 38, 0.08); }
+.pbus-contacts span { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; color: var(--text-muted); display: inline-flex; align-items: center; gap: 3px; }
+.pbus-contacts strong { font-size: 0.88rem; }
+.pbus-contacts a { display: inline-flex; align-items: center; gap: 4px; font-size: 0.78rem; color: #2563eb; text-decoration: none; font-weight: 600; margin-top: 2px; }
+
+.pbus-gps { display: flex; align-items: flex-start; gap: 10px; padding: 13px 15px; border-radius: 12px; font-size: 0.82rem; }
+.pbus-gps.offline { background: rgba(100, 116, 139, 0.1); border: 1px dashed var(--border-strong); color: var(--text-secondary); }
+.pbus-gps.live { background: rgba(22, 163, 74, 0.1); border: 1px solid rgba(22, 163, 74, 0.35); color: #15803d; }
+.pbus-gps strong { display: block; margin-bottom: 2px; color: var(--text-primary); }
+
+.pbus-stops { display: flex; flex-direction: column; gap: 10px; }
+.pbus-stop { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--bg-surface-muted); }
+.pbus-stop-num { width: 24px; height: 24px; border-radius: 999px; background: #2563eb; color: #fff; font-size: 0.72rem; font-weight: 700; display: grid; place-items: center; flex-shrink: 0; }
+.pbus-stop strong { display: block; font-size: 0.86rem; }
+.pbus-stop-times { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 3px; font-size: 0.74rem; color: var(--text-secondary); }
+.pbus-stop-times span { display: inline-flex; align-items: center; gap: 3px; }
+
+.pbus-muted { margin: 0; font-size: 0.84rem; color: var(--text-muted); }
+.pbus-empty { padding: 48px 24px; text-align: center; background: var(--bg-surface); border: 1px dashed var(--border-strong); border-radius: 16px; color: var(--text-secondary); }
+.pbus-empty svg { color: #2563eb; margin-bottom: 8px; }
+
+@media (max-width: 960px) {
+  .pbus-grid { grid-template-columns: 1fr; }
+  .pbus-contacts { grid-template-columns: 1fr; }
+}

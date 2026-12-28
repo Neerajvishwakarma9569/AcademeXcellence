@@ -1,0 +1,625 @@
+.fees-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fees-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.fees-header h1 {
+  margin: 0 0 4px;
+  font-size: 1.56rem;
+  letter-spacing: -0.02em;
+}
+
+.fees-header p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  max-width: 680px;
+}
+
+.fees-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fees-btn-pri {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fees-btn-pri:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.fees-btn-sec {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fees-btn-sec:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.fees-toast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 15px;
+  border-radius: var(--radius-sm);
+  background: var(--color-success-soft);
+  color: var(--color-success);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.fees-toast.error {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+.fees-toast button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.fees-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fees-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.fees-card-head h2 {
+  margin: 0;
+  font-size: 1.02rem;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.fees-muted {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.fees-class-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 10px;
+}
+
+.fees-class-tile {
+  text-align: left;
+  padding: 12px 13px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+.fees-class-tile:hover {
+  border-color: var(--color-primary);
+}
+
+.fees-class-tile.active {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+  box-shadow: 0 8px 18px rgba(79, 70, 229, 0.14);
+}
+
+.fees-tile-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.86rem;
+}
+
+.fees-tile-top span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.fees-tile-counts {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.fees-tile-counts .ok {
+  color: #16a34a;
+}
+
+.fees-tile-counts .bad {
+  color: #dc2626;
+}
+
+.fees-tile-bar,
+.fees-mini-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border-color);
+  overflow: hidden;
+}
+
+.fees-tile-fill,
+.fees-mini-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+}
+
+.fees-tile-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.fees-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fees-kpi {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 15px 17px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.fees-kpi-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.fees-kpi-icon.indigo { background: linear-gradient(135deg, #4f46e5, #6366f1); }
+.fees-kpi-icon.green { background: linear-gradient(135deg, #15803d, #22c55e); }
+.fees-kpi-icon.red { background: linear-gradient(135deg, #b91c1c, #ef4444); }
+.fees-kpi-icon.blue { background: linear-gradient(135deg, #0284c7, #0ea5e9); }
+
+.fees-kpi > div:last-child {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fees-kpi span {
+  font-size: 0.73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.fees-kpi strong {
+  font-size: 1.32rem;
+  line-height: 1.2;
+}
+
+.fees-kpi small {
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.fees-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.fees-search-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  align-items: center;
+}
+
+.fees-search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--color-primary);
+  pointer-events: none;
+}
+
+.fees-search-wrap input {
+  width: 100%;
+  height: 40px;
+  padding: 0 36px 0 38px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+  font-size: 0.86rem;
+}
+
+.fees-search-clear {
+  position: absolute;
+  right: 9px;
+  border: none;
+  background: var(--border-color);
+  color: var(--text-primary);
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.fees-status-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.fees-pill-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-muted);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fees-pill-btn.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.fees-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.fees-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.83rem;
+}
+
+.fees-table th {
+  text-align: left;
+  padding: 10px 9px;
+  font-size: 0.71rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.fees-table td {
+  padding: 10px 9px;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+}
+
+.fees-stu-cell,
+.fees-parent-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fees-stu-cell small,
+.fees-disc {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.fees-parent-cell span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.fees-amt-ok {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.fees-amt-bad {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .fees-amt-ok {
+  color: #4ade80;
+}
+
+[data-theme='dark'] .fees-amt-bad {
+  color: #f87171;
+}
+
+.fees-status {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.fees-status.PAID {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+}
+
+.fees-status.PARTIAL {
+  background: var(--color-warning-soft);
+  color: var(--color-warning);
+}
+
+.fees-status.DUE {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+.fees-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.fees-btn-sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fees-btn-sm.pri {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.fees-btn-sm.danger {
+  color: var(--color-danger);
+}
+
+.fees-btn-sm:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.fees-empty {
+  padding: 28px 14px;
+  text-align: center;
+  color: var(--text-muted);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+/* Modals */
+.fees-modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.58);
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  z-index: 95;
+}
+
+.fees-modal {
+  width: min(640px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.34);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.fees-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.fees-modal-head h2 {
+  margin: 0 0 3px;
+  font-size: 1.2rem;
+}
+
+.fees-modal-head p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+}
+
+.fees-close {
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.fees-pay-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-color);
+}
+
+.fees-pay-summary div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fees-pay-summary span {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.fees-pay-summary strong {
+  font-size: 1.12rem;
+}
+
+.fees-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fees-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.fees-field.span-2 {
+  grid-column: span 2;
+}
+
+.fees-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.fees-field input,
+.fees-field select,
+.fees-field textarea {
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+  font-size: 0.87rem;
+}
+
+.fees-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.83rem;
+  cursor: pointer;
+}
+
+.fees-check input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary);
+}
+
+.fees-modal-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 1024px) {
+  .fees-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .fees-kpi-grid,
+  .fees-form-grid,
+  .fees-pay-summary {
+    grid-template-columns: 1fr;
+  }
+  .fees-field.span-2 {
+    grid-column: span 1;
+  }
+}
